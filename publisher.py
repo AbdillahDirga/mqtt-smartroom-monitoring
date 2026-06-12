@@ -22,28 +22,18 @@ while True:
     ])
 
     data = [
-
-    # FLOOR 1
-    ("smartroom/floor1/temperature", f"{temperature} °C"),
-    ("smartroom/floor1/light", f"{light_intensity} lux"),
-    ("smartroom/floor1/airquality", f"{air_quality} ppm"),
-    ("smartroom/floor1/gassmoke", f"{gas_smoke} ppm"),
-    ("smartroom/floor1/motion", motion),
-
-    # FLOOR 2
-    ("smartroom/floor2/temperature", f"{temperature} °C"),
-    ("smartroom/floor2/light", f"{light_intensity} lux"),
-    ("smartroom/floor2/airquality", f"{air_quality} ppm"),
-    ("smartroom/floor2/gassmoke", f"{gas_smoke} ppm"),
-    ("smartroom/floor2/motion", motion)
-
+    ("smartroom/temperature", f"{temperature} °C"),
+    ("smartroom/light", f"{light_intensity} lux"),
+    ("smartroom/airquality", f"{air_quality} ppm"),
+    ("smartroom/gassmoke", f"{gas_smoke} ppm"),
+    ("smartroom/motion", motion)
     ]
 
     print("===== DATA SENT =====")
 
     for topic, message in data:
 
-        client.publish(topic, message, qos=2)
+        client.publish(topic, message)
 
         print(f"Topic   : {topic}")
         print(f"Message : {message}")
