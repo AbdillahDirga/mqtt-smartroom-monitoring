@@ -4,7 +4,7 @@ import paho.mqtt.client as mqtt
 def on_connect(client, userdata, flags, reason_code, properties):
     print("Connected to MQTT Broker")
 
-    client.subscribe("smartroom/#", qos=2)
+    client.subscribe(topic)
 
     print("Subscribed to all Smart Room topics")
     print("Waiting for messages...\n")
