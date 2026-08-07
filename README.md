@@ -331,5 +331,5 @@ smartroom/floor2/motion
 ### Skenario 7 - Wildcard #
 
 <p align="center">
-  <img src="images/Wildcard_Topic_(#).png" width="900">
+  <img src="images/Wildcard_Topic_hash.png" width="900">
 </p>
