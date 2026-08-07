@@ -2,6 +2,10 @@
 
 Implementasi komunikasi MQTT menggunakan Python dan Mosquitto Broker pada studi kasus Smart Room Monitoring untuk mata kuliah Cyber Physical System (CPS).
 
+[![Python](https://img.shields.io/badge/Python-3.12-blue)](https://www.python.org/)
+[![MQTT](https://img.shields.io/badge/MQTT-Mosquitto-green)](https://mqtt.org/)
+[![Mosquitto](https://img.shields.io/badge/Broker-Mosquitto-orange)](https://mosquitto.org/)
+
 ## Deskripsi Sistem
 
 Sistem mensimulasikan sensor ruangan yang mengirimkan data secara periodik menggunakan protokol MQTT.
@@ -17,6 +21,16 @@ Parameter yang dikirim:
 Data dikirim setiap 1,5 detik dari Publisher ke Mosquitto Broker dan diterima oleh Subscriber.
 
 ---
+
+## Daftar Isi
+
+- [Deskripsi Sistem](#deskripsi-sistem)
+- [Software yang Dibutuhkan](#software-yang-dibutuhkan)
+- [Konfigurasi Pengujian](#konfigurasi-pengujian)
+- [Menjalankan Program](#menjalankan-program)
+- [Struktur Topik MQTT](#struktur-topik-mqtt)
+- [Fitur yang Diimplementasikan](#fitur-yang-diimplementasikan)
+- [Hasil Pengujian](#hasil-pengujian)
 
 ## Software yang Dibutuhkan
 
@@ -276,10 +290,46 @@ smartroom/floor2/motion
 
 ---
 
-## Author
+## Hasil Pengujian
 
-Abdillah Abyan Ilman Nafian
+### Skenario 1 - Komunikasi Dasar Publisher-Subscriber
 
-Teknik Komputer
+<p align="center">
+  <img src="images/basic_pub_sub.png" width="900">
+</p>
 
-Universitas Brawijaya
+### Skenario 2 - QoS 0
+
+<p align="center">
+  <img src="images/qos0.png" width="900">
+</p>
+
+### Skenario 3 - QoS 1
+
+<p align="center">
+  <img src="images/qos1.png" width="900">
+</p>
+
+### Skenario 4 - QoS 2
+
+<p align="center">
+  <img src="images/qos2.png" width="900">
+</p>
+
+### Skenario 5 - Multiple Topic
+
+<p align="center">
+  <img src="images/multiple_topic.png" width="900">
+</p>
+
+### Skenario 6 - Wildcard +
+
+<p align="center">
+  <img src="images/wildcard_plus.png" width="900">
+</p>
+
+### Skenario 7 - Wildcard #
+
+<p align="center">
+  <img src="images/wildcard_hash.png" width="900">
+</p>
