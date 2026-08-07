@@ -295,41 +295,41 @@ smartroom/floor2/motion
 ### Skenario 1 - Komunikasi Dasar Publisher-Subscriber
 
 <p align="center">
-  <img src="images/basic_pub_sub.png" width="900">
+  <img src="images/Komunikasi_Dasar.png" width="900">
 </p>
 
 ### Skenario 2 - QoS 0
 
 <p align="center">
-  <img src="images/qos0.png" width="900">
+  <img src="images/QoS_0.png" width="900">
 </p>
 
 ### Skenario 3 - QoS 1
 
 <p align="center">
-  <img src="images/qos1.png" width="900">
+  <img src="images/QoS_1.png" width="900">
 </p>
 
 ### Skenario 4 - QoS 2
 
 <p align="center">
-  <img src="images/qos2.png" width="900">
+  <img src="images/QoS_2.png" width="900">
 </p>
 
 ### Skenario 5 - Multiple Topic
 
 <p align="center">
-  <img src="images/multiple_topic.png" width="900">
+  <img src="images/Multiple_Topics.png" width="900">
 </p>
 
 ### Skenario 6 - Wildcard +
 
 <p align="center">
-  <img src="images/wildcard_plus.png" width="900">
+  <img src="images/Wildcard_Topic_(+).png" width="900">
 </p>
 
 ### Skenario 7 - Wildcard #
 
 <p align="center">
-  <img src="images/wildcard_hash.png" width="900">
+  <img src="images/Wildcard_Topic_(#).png" width="900">
 </p>
